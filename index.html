@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FDEタイプ診断 | Findy</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .option-card:hover { transform: translateY(-2px); }
+    .transition-all-custom { transition: all 0.3s ease-in-out; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans min-h-screen flex flex-col items-center justify-center p-4">
+
+  <div class="max-w-2xl w-full bg-white rounded-2xl shadow-xl overflow-hidden border border-slate-100">
+    
+    <!-- Header -->
+    <div class="bg-indigo-900 text-white p-6 text-center relative">
+      <span class="text-xs uppercase tracking-widest text-indigo-300 font-bold">Findy シニアSE向けキャリア診断</span>
+      <h1 class="text-2xl font-bold mt-1">FDE（Forward Deployed Engineer）タイプ診断</h1>
+      <p class="text-xs text-indigo-200 mt-2">あなたの経験やスキルがどの「FDEスタイル」で一番活きるかを判別します</p>
+    </div>
+
+    <!-- Quiz Area -->
+    <div id="quiz-container" class="p-6 md:p-8">
+      <!-- Progress Bar -->
+      <div class="mb-6">
+        <div class="flex justify-between text-xs text-slate-500 font-medium mb-1">
+          <span id="progress-text">Q1 / 4</span>
+          <span id="progress-percent">25%</span>
+        </div>
+        <div class="w-full bg-slate-100 rounded-full h-2">
+          <div id="progress-bar" class="bg-indigo-600 h-2 rounded-full transition-all-custom" style="width: 25%"></div>
+        </div>
+      </div>
+
+      <!-- Question Title -->
+      <h2 id="question-title" class="text-lg font-bold text-slate-900 mb-6">これまでの主なご経験領域は？</h2>
+
+      <!-- Options -->
+      <div id="options-container" class="space-y-3">
+        <!-- JSで動的生成 -->
+      </div>
+    </div>
+
+    <!-- Result Area (Initially Hidden) -->
+    <div id="result-container" class="p-6 md:p-8 hidden">
+      <div class="text-center mb-6">
+        <span class="bg-indigo-100 text-indigo-800 text-xs font-bold px-3 py-1 rounded-full">診断結果</span>
+        <h2 id="result-type" class="text-2xl font-extrabold text-slate-900 mt-3">コンサル・アーキテクト型 FDE</h2>
+        <p id="result-badge" class="text-sm font-semibold text-indigo-600 mt-1">SIer/PM経験を最大活用する上流イノベーター</p>
+      </div>
+
+      <!-- FDE Level Card -->
+      <div class="bg-gradient-to-r from-slate-900 to-indigo-950 text-white rounded-xl p-5 mb-6 shadow-inner">
+        <div class="flex justify-between items-center mb-2">
+          <span class="text-xs text-indigo-300 uppercase tracking-wider font-semibold">想定FDEレベル</span>
+          <span id="result-level-badge" class="bg-indigo-500 text-white text-xs font-bold px-2.5 py-0.5 rounded-full">Lv. 3 / 5</span>
+        </div>
+        <div id="result-level-name" class="text-lg font-bold">即戦力 FDE チャレンジャー</div>
+        <p id="result-level-desc" class="text-xs text-slate-300 mt-2 leading-relaxed">これまでの上流設計経験とステークホルダー調整力が強力な武器です。LLM/RAG等の基礎理解を加えることで、即座に第一線のFDEとして活躍可能です。</p>
+      </div>
+
+      <!-- Type Description -->
+      <div class="mb-6 bg-slate-50 p-4 rounded-xl border border-slate-200">
+        <h3 class="font-bold text-slate-900 text-sm mb-2 flex items-center">
+          <svg class="w-4 h-4 text-indigo-600 mr-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+          あなたの強みと活きる経験
+        </h3>
+        <p id="result-description" class="text-xs text-slate-600 leading-relaxed">
+          顧客の複雑な課題や要件を構造化し、AI/LLMを活用したシステム構想へ落とし込む役割に最適です。自ら高度なコーディングをを行わなくても、SIerやコンサルで培ったPM力とアーキテクチャ設計力がそのままFDEとしての価値になります。
+        </p>
+      </div>
+
+      <!-- Action Steps -->
+      <div class="mb-6">
+        <h3 class="font-bold text-slate-900 text-sm mb-2">ネクストレベルへのアクションステップ</h3>
+        <ul id="result-actions" class="text-xs text-slate-600 space-y-1.5 list-disc pl-4">
+          <li>CursorやClaude等の生成AI開発ツールを実際の業務整理に導入してみる</li>
+          <li>RAGやAIエージェントの標準的なアーキテクチャパターンを把握する</li>
+        </ul>
+      </div>
+
+      <!-- Recommended Job List -->
+      <div class="border-t border-slate-200 pt-6">
+        <h3 class="font-bold text-slate-900 text-sm mb-4 flex items-center justify-between">
+          <span>あなたにおすすめのFDE求人</span>
+          <span class="text-xs text-indigo-600 font-normal">Findy厳選</span>
+        </h3>
+        <div id="job-list" class="space-y-3">
+          <!-- JSで動的生成 -->
+        </div>
+      </div>
+
+      <!-- Footer Buttons -->
+      <div class="mt-8 flex flex-col sm:flex-row gap-3">
+        <button onclick="resetQuiz()" class="w-full sm:w-1/3 py-3 border border-slate-300 rounded-xl text-xs font-bold text-slate-600 hover:bg-slate-50 transition">
+          もう一度診断する
+        </button>
+        <a href="https://findy-code.io/" target="_blank" class="w-full sm:w-2/3 py-3 bg-indigo-600 hover:bg-indigo-700 text-white rounded-xl text-xs font-bold text-center transition shadow-md flex items-center justify-center">
+          この条件でFindyの求人を見る・相談する
+          <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+        </a>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    const questions = [
+      {
+        title: "Q1. これまでのエンジニア・SEとしての主な経験軸は？",
+        options: [
+          { label: "SIerでのPM/PL、上流工程（要件定義・基本設計）や顧客折衝", type: "consultant" },
+          { label: "Webアプリやクラウド環境でのフルスタックな開発・実装業務", type: "builder" },
+          { label: "製造・建設・金融など特定の業界業務に特化したシステム開発", type: "domain" },
+          { label: "顧客への技術提案・導入支援・プリセールスやCSエンジニア", type: "product" }
+        ]
+      },
+      {
+        title: "Q2. FDEとして一番発揮できそうな「あなたの武器」は？",
+        options: [
+          { label: "曖昧な顧客課題を整理し、全体アーキテクチャやAI戦略に落とし込む力", type: "consultant" },
+          { label: "Python/TypeScriptやLLM/RAGを用いて自力で高速にWeb・AIアプリを組む力", type: "builder" },
+          { label: "現場の泥臭い業務プロセスを深く理解し、現場担当者を巻き込む力", type: "domain" },
+          { label: "既製プロダクトやAPIを組み合わせ、企業環境へ安全に統合・最適化する力", type: "product" }
+        ]
+      },
+      {
+        title: "Q3. 今後FDEとしてチャレンジしたい志向性・働き方は？",
+        options: [
+          { label: "顧客の経営層や事業責任者と対峙し、プロジェクトの司令塔として動きたい", type: "consultant" },
+          { label: "最新AI技術やAIエージェントを駆使し、自ら手を動かして爆速で実装したい", type: "builder" },
+          { label: "特定の深い業界課題に踏み込み、AIで劇的な現場業務改革を起こしたい", type: "domain" },
+          { label: "完成度の高い自社AIプロダクトの導入を拡大させ、大企業を成功に導きたい", type: "product" }
+        ]
+      },
+      {
+        title: "Q4. 現在のAIツール活用やキャッチアップの状況は？",
+        options: [
+          { label: "要件整理や仕様化にChatGPT/Claude等の生成AIを積極的に活用中", type: "consultant" },
+          { label: "CursorやClaude Code等のAI駆動開発ツールを日常的に使ってコーディング中", type: "builder" },
+          { label: "DifyやLangChainなどのノーコード/ローコードでのプロトタイピングを検証中", type: "domain" },
+          { label: "主要クラウドAPIやOpenAI/Anthropic等の技術仕様を常に追っている", type: "product" }
+        ]
+      }
+    ];
+
+    const typeDetails = {
+      consultant: {
+        name: "コンサル・アーキテクト型 FDE",
+        badge: "SIer/PM経験を最大活用する上流イノベーター",
+        level: "Lv. 3 / 5",
+        levelName: "即戦力 FDE チャレンジャー",
+        levelDesc: "上流設計能力とステークホルダー調整力が最大の武器です。LLM/RAGの基本概念を押さえることで、即座に年収1,000万〜1,500万円帯のFDEとして活躍可能です。",
+        desc: "顧客の抽象的な課題を構造化し、AI/LLMを活用したソリューション設計を行う司令塔スタイル。コードを1から書き続けるのではなく、要件定義・システムアーキテクチャ選定・現場調整を主導します。",
+        actions: [
+          "RAGやLLMエージェントの標準構成パターン（LangChain/Dify等）の理解を深める",
+          "Cursor等のAIエージェントツールを活用したプロトタイピング手法を体験する"
+        ],
+        jobs: [
+          { company: "日系大手AIソリューション企業", title: "FDE（生成AI/要件定義・アーキテクト）", salary: "1,000万円 〜 1,800万円", tags: ["SIer歓迎", "上流工程中心"] },
+          { company: "エンタープライズDXスタートアップ", title: "Lead Forward Deployed Engineer", salary: "1,200万円 〜 2,000万円", tags: ["PM経験活きる", "リモート可"] }
+        ]
+      },
+      builder: {
+        name: "ハンズオン・ビルダー型 FDE",
+        badge: "手を動かし爆速で実装・デプロイするAIエンジニア",
+        level: "Lv. 4 / 5",
+        levelName: "リード FDE スぺシャリスト",
+        levelDesc: "高い実装力と新技術への追従速度が魅力的です。外資系AI企業を含む高報酬マーケット（1,500万〜3,000万円以上）への挑戦権を十分保持しています。",
+        desc: "顧客環境に深く入り込み、PoC構築から本番デプロイまでをコードで高速解決するスタイル。Python/TypeScriptや最新AIスタックを駆使し、顧客の目前でプロトタイプを作り切る突破力が特徴です。",
+        actions: [
+          "顧客先環境（AWS/GCP/Azure/オンプレ）へのデプロイ・セキュリティ要件の整理能力を研ぎ澄ます",
+          "英語でのドキュメント読解・技術折衝スキルを高めて外資系FDEも選択肢に入れる"
+        ],
+        jobs: [
+          { company: "グローバル先端AIベンダー", title: "Forward Deployed Software Engineer", salary: "2,000万円 〜 4,000万円", tags: ["Python", "実装率80%", "英語"] },
+          { company: "次世代AIプラットフォーム企業", title: "FDE (AI Agent & RAG Builder)", salary: "1,200万円 〜 2,200万円", tags: ["TypeScript", "フルリモート"] }
+        ]
+      },
+      domain: {
+        name: "ドメインDX・現場密着型 FDE",
+        badge: "現場の泥臭い課題に切り込み業務を変革するハンター",
+        level: "Lv. 3 / 5",
+        levelName: "即戦力 ドメインFDE",
+        levelDesc: "製造・建設・金融・物流などの業界固有ノウハウと泥臭い泥臭い巻き込み力が最大の価値です。現場重視のAIプロジェクトで圧倒的な引く手あまた状態です。",
+        desc: "特定業界の現場プロセスに入り込み、現場作業者や業務担当者と直接信頼を築きながらAIを組み込むスタイル。システム導入で終わらせず、現場のオペレーション刷新まで完遂させます。",
+        actions: [
+          "現場のワークフロー自動化（Dify / LangGraph等）の最新トレンドを押さえる",
+          "業界特有のデータ形式やプライベート環境でのAI活用ノウハウを蓄積する"
+        ],
+        jobs: [
+          { company: "バーティカルAI SaaS企業", title: "FDE (製造・建設向け現場DX)", salary: "900万円 〜 1,600万円", tags: ["ドメイン知識活きる", "出張あり"] },
+          { company: "モビリティ/社会インフラAI", title: "Forward Deployed Engineer", salary: "1,000万円 〜 1,800万円", tags: ["現場密着", "PoC実装"] }
+        ]
+      },
+      product: {
+        name: "プロダクト・デプロイ型 FDE",
+        badge: "自社AI製品をエンタープライズへ組み込む導入のプロ",
+        level: "Lv. 3 / 5",
+        levelName: "即戦力 プロダクトFDE",
+        levelDesc: "API連携、認証、既存システムとの統合知識が活きるポジションです。カスタマーサクセスやプリセールス経験からのステップアップに最適です。",
+        desc: "自社のコアプロダクト・基盤モデルを、大手顧客の複雑なIT基盤（オンプレ・クラウド・既存SaaS）に合わせてカスタム統合・拡張デプロイしていくスタイルです。",
+        actions: [
+          "主要SaaSやデータベースとのAPI連携・認証基盤（OAuth/SAML）の知識を深める",
+          "顧客側情シスやセキュリティ部門との合意形成ノウハウを磨く"
+        ],
+        jobs: [
+          { company: "エンタープライズ向けAI SaaS", title: "FDE (Product Integration)", salary: "1,000万円 〜 1,700万円", tags: ["API連携", "プリセールス歓迎"] },
+          { company: "AIプラットフォーム企業", title: "Forward Deployment Engineer", salary: "1,200万円 〜 2,000万円", tags: ["大手企業導入", "要件定義"] }
+        ]
+      }
+    };
+
+    let currentQuestion = 0;
+    let scores = { consultant: 0, builder: 0, domain: 0, product: 0 };
+
+    function renderQuestion() {
+      const q = questions[currentQuestion];
+      document.getElementById('question-title').innerText = q.title;
+      document.getElementById('progress-text').innerText = `Q${currentQuestion + 1} / ${questions.length}`;
+      const progressPercent = ((currentQuestion + 1) / questions.length) * 100;
+      document.getElementById('progress-bar').style.width = `${progressPercent}%`;
+      document.getElementById('progress-percent').innerText = `${progressPercent}%`;
+
+      const optionsContainer = document.getElementById('options-container');
+      optionsContainer.innerHTML = '';
+
+      q.options.forEach((opt) => {
+        const btn = document.createElement('button');
+        btn.className = "option-card w-full text-left p-4 rounded-xl border border-slate-200 hover:border-indigo-500 hover:bg-indigo-50/50 transition-all-custom flex items-center justify-between group";
+        btn.onclick = () => selectOption(opt.type);
+        btn.innerHTML = `
+          <span class="text-xs font-medium text-slate-700 group-hover:text-indigo-900">${opt.label}</span>
+          <svg class="w-4 h-4 text-slate-300 group-hover:text-indigo-600 ml-2 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+        `;
+        optionsContainer.appendChild(btn);
+      });
+    }
+
+    function selectOption(type) {
+      scores[type]++;
+      currentQuestion++;
+
+      if (currentQuestion < questions.length) {
+        renderQuestion();
+      } else {
+        showResult();
+      }
+    }
+
+    function showResult() {
+      document.getElementById('quiz-container').classList.add('hidden');
+      document.getElementById('result-container').classList.remove('hidden');
+
+      // 最もスコアが高いタイプを選出
+      let highestType = 'consultant';
+      let maxScore = -1;
+      for (const [type, score] of Object.entries(scores)) {
+        if (score > maxScore) {
+          maxScore = score;
+          highestType = type;
+        }
+      }
+
+      const res = typeDetails[highestType];
+      document.getElementById('result-type').innerText = res.name;
+      document.getElementById('result-badge').innerText = res.badge;
+      document.getElementById('result-level-badge').innerText = res.level;
+      document.getElementById('result-level-name').innerText = res.levelName;
+      document.getElementById('result-level-desc').innerText = res.levelDesc;
+      document.getElementById('result-description').innerText = res.desc;
+
+      const actionsList = document.getElementById('result-actions');
+      actionsList.innerHTML = '';
+      res.actions.forEach(action => {
+        const li = document.createElement('li');
+        li.innerText = action;
+        actionsList.appendChild(li);
+      });
+
+      const jobList = document.getElementById('job-list');
+      jobList.innerHTML = '';
+      res.jobs.forEach(job => {
+        const jobCard = document.createElement('div');
+        jobCard.className = "p-3.5 rounded-lg border border-slate-200 bg-white hover:border-indigo-300 transition shadow-sm";
+        
+        let tagsHtml = job.tags.map(t => `<span class="bg-slate-100 text-slate-600 text-[10px] px-2 py-0.5 rounded mr-1">${t}</span>`).join('');
+        
+        jobCard.innerHTML = `
+          <div class="text-[10px] font-bold text-indigo-600">${job.company}</div>
+          <div class="text-xs font-bold text-slate-800 mt-0.5">${job.title}</div>
+          <div class="flex items-center justify-between mt-2">
+            <div class="text-xs font-extrabold text-slate-900">${job.salary}</div>
+            <div>${tagsHtml}</div>
+          </div>
+        `;
+        jobList.appendChild(jobCard);
+      });
+    }
+
+    function resetQuiz() {
+      currentQuestion = 0;
+      scores = { consultant: 0, builder: 0, domain: 0, product: 0 };
+      document.getElementById('result-container').classList.add('hidden');
+      document.getElementById('quiz-container').classList.remove('hidden');
+      renderQuestion();
+    }
+
+    // 初期化
+    renderQuestion();
+  </script>
+</body>
+</html>
