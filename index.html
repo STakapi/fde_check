@@ -1,3 +1,223 @@
+
+Gemini
+チャットを新規作成
+チャットを検索
+画像
+動画
+ライブラリ
+Gem
+シニアSE向けFDE求人の整理軸とマッピング案
+注目SRE求人の共通点と市場トレンド
+動画要約リクエスト失敗
+FDE役割の二面性と採用戦略
+参考資料リストのテキスト化
+FDEイベント趣旨文の校正
+レッドハットのサービスと競合
+Slido質問のエクスポート方法
+日本のオラクルエンジニアの基幹系
+SRE/インフラキャリアイベント趣旨文作成
+US面談獲得数増加のための施策
+画像からの文字起こし結果
+Figma: Design Tool or Action Figure?
+企業属性の内訳を円グラフで表示
+FDEキャリアロードマップ作成支援
+Google連絡先インポートの必須項目
+メルマガ施策の検証仮説特定
+人材要件カテゴリーの重複整理
+ヒアリングメモの構造化提案
+SIer SEのキャリアパスLP記事作成
+Googleスライドのツールバーが表示されない
+Roland VR-6HD 出力問題の解決
+購買稟議：オフラインイベント費用レビュー
+US面談数と売上貢献の接続
+エンジニア向けメルマガコンテンツ設計
+URLパラメーターの確認と解説
+Gemini との会話
+いまシニアSEの新規獲得に向けて、FDEの訴求フックにしたLPを作成中。そこにFindyで公開しているFDEの各求人を掲載するうえで、求人整理のためのFDE整理の参考にしたいんだけど、下記をもとに整理軸を整理してもらえますか？
+
+最終的には各求人をマジッククアドラント的にマッピングするか、または求職者がFDE求人を見る上でどんなポイントを参考にしたいかを判別できるような整理軸ができたらいいなと思う。（例えばFDEにはコーディング寄りとコンサルティング寄りと企業（求人）ごと業務比率にばらつきがある。また求めるスキル感もばらつきがある。FDE求人に共通するものや多い順をマッピング・可視化できたらいいのかも・・）
+
+
+
+https://app.notion.com/p/findy/FDE-39e04bf5e7e4807291f4f03961211cd9?source=copy_link
+
+https://comemo.nikkei.com/n/n8fcec9d3d10f
+
+https://note.com/gaijineers/n/nf475107b1c31
+
+https://japan-fde.org/blog/how-to-become-fde
+
+ご共有いただいた記事（特にnoteの求人分析記事と日本FDE協会の解説）は、FDE（Forward Deployed Engineer）の現状とグラデーションを非常に的確に捉えています。これらをベースに、シニアSE獲得向けLPでFDE求人を整理・マッピングするための「整理軸」をご提案します。
+
+求職者（特にシニアSE）が「自分のスキルや志向性がどこにフィットするか」を直感的に理解できるよう、①マジッククアドラント（2軸マトリクス）案と、②求職者目線のチェックポイント案の2段構えで整理しました。
+
+① マジッククアドラント（2軸マトリクス）の整理軸案
+FDEの求人には「役割の比重」と「ソリューションの起点」に大きなばらつきがあります。以下の2軸でマッピングすると、各企業・求人の立ち位置が明確になります。
+
+縦軸：役割の比重（コーディング中心 ⇔ コンサル・要件定義中心）
+上部（Builder / 実装特化）: 業務の70〜90%がコーディング。顧客先でAIシステムを自らの手で構築・デプロイするSWE（ソフトウェアエンジニア）に近い役割。（外資系やAIスタートアップに多い）
+
+下部（Sales Engineer+ / コンサル特化）: 業務の多くが技術コンサルティング、要件定義、アーキテクチャ設計、ステークホルダー調整。SIerやITコンサルの経験が活きやすい役割。（日系企業に多い）
+
+横軸：ソリューションの起点（プロダクト主導 ⇔ 課題解決主導）
+左側（プロダクト主導型）: 自社の強力な完成済みAIプロダクト（基盤モデルやSaaS）があり、それを顧客環境にいかにフィットさせてデプロイするかがミッション。
+
+右側（課題・受託主導型）: 顧客のふわっとした課題が先にあり、「そもそもどこにAIを使うか」から入り込み、自社基盤や各種APIを組み合わせてゼロベースでソリューションを設計・構築する。
+
+【4つの象限のイメージ】
+
+左上（実装 × プロダクト）：外資系AI企業（OpenAI、Palantir等）。自社ツールを駆使してゴリゴリ実装する。
+
+右上（実装 × 課題解決）：日系AI開発スタートアップ。顧客の現場に入り込み、高速でPoCから本番実装まで手を動かす。
+
+右下（コンサル × 課題解決）★シニアSEに一番刺さる層：日系AIコンサル・受託系。顧客の業務フローを構造化し、要件定義からプロジェクトをリードする。SIerの経験にAI/LLMの知識を乗せるだけで即戦力になりやすい。
+
+左下（コンサル × プロダクト）：SaaS企業の導入コンサル（カスタマーサクセス寄り）。自社SaaSのAI機能を大手企業に導入するための技術的折衝を行う。
+
+② 求職者（シニアSE）が求人を見る上で参考にしたい5つの判別ポイント
+LP内で各求人に「タグ付け」や「レーダーチャート」をつけるとしたら、以下の5つのポイント（多い順・共通する順）で整理すると親切です。
+
+1. 業務比率（実装 vs 上流工程）
+
+「手を動かしてコードを書き続けたい」のか、「これまでの要件定義や顧客折衝の経験（SI/PM経験）を活かしたい」のかが最大の分かれ道です。
+
+2. 働き方・現場への入り込み度（フルリモート vs 出張/常駐）
+
+リモート完結型: 日系企業に多く、オンラインでの顧客折衝が中心。
+
+オンサイト型: 外資系や特定のバーティカルSaaS（製造・建設・ロボティクスなど）に多く、実際に顧客の現場（工場やオフィス）に出向いてデプロイを行う。
+
+3. 求められるバックグラウンド
+
+SIer/コンサル出身歓迎: 大規模システムの設計・開発やステークホルダー調整経験を評価（日系FDEに多い）。
+
+Founder/フルスタック出身歓迎: ゼロイチでのプロダクト開発経験を評価（外資系FDEに多い）。
+
+4. 扱う技術の幅（自社技術特化 vs LLM/RAG全般）
+
+自社の特定プラットフォームに習熟するのか、LangChain/Difyなどオープンな生成AIエコシステムを幅広く組み合わせて構築するのか。
+
+5. 語学力と報酬のトレードオフ
+
+英語必須: 外資系。年収2,000万〜5,000万円レベルを狙えるが、バイリンガル要件と高い技術力が求められる。
+
+日本語のみ: 日系。年収は700万〜1,500万円程度だが、日本のエンタープライズ特有の業務理解やSI経験が高く評価される。
+
+LP制作に向けたアドバイス（シニアSEのフックとして）
+共有いただいたnote記事にもある通り、「日系FDEの多くは、SIerの仕事にAI/LLMの実装が加わったもの」という事実は、シニアSEにとって非常に強力な訴求ポイントになります。
+
+「FDE＝一部の天才エンジニアだけのもの」という誤解を解き、「あなたがこれまでSIerや受託開発で培ってきた『複雑な業務の構造化』や『要件定義・ステークホルダー調整』のスキルこそが、FDEとしていま一番求められている」というメッセージを伝えた上で、上記のマトリクスで求人を提示すると、Findy経由でのFDE求人への応募意欲を強く喚起できるはずです。
+
+FDEを類型3~4つに分けて（○○型FDEみたいな）、求人をそれぞれの類型ごと振り分けつつ、求職者には自分に合うFDE型をみつけてもらうのがいいのかなと思っている。あなたの経験がどう活かせるのか？がわかるように、ゲーミフィケーションを取り入れて下記のようなFDE診断的なものをつくりたい。
+
+もし診断ツールをつくるうえで参考にするといいFindyのデータなどあればあわせて教えてください。
+
+
+
+＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝
+
+「FDEタイプ診断」
+
+
+
+＃ユーザーに診断させるもの（回答させるもの）
+
+・これまでの経験
+
+・技術的スキル
+
+・キャリア志向性・価値観
+
+・ソフトスキル
+
+
+
+＃診断ツールのイメージ
+
+https://japan-fde.org/certification/skill-check
+
+
+
+＃最後の画面イメージ（アウトプット）
+
+・あなたの経験FDE型（類型に沿って）
+
+　→「○○型FDE」とその説明
+
+・FDEレベル
+
+　→５段階くらいで、FDEになれるかも～あなたはFDEかも　といった形でレベル感と次へのステップがみれる
+
+・FDE類型に沿ったおすすめ求人紹介 
+
+シニアSEが自身の経験の活かし方を直感的に理解し、即座に応募へ繋げられる「FDEタイプ診断」の分類軸、診断ロジック、アウトプット設計、および活用可能なFindyのデータ要素を整理しました。
+
+1. FDEの4つの類型（「〇〇型FDE」）
+
+シニアSEの強み（上流工程・業務理解）とFDEの市場求人を掛け合わせ、以下の4タイプに分類します。
+
+FDEタイプ	業務・ミッションの特徴	主なターゲット（活きる経験）	求める主要スキル
+① コンサル・アーキテクト型	顧客の抽象的な課題を構造化し、システム全体のアーキテクチャ設計やAI活用方針を策定する（上流7:実装3）	SIerのPM/PL、ITコンサルタント、ソリューションアーキテクト	要件定義、業務フロー構築、ステークホルダー調整、AI概論知識
+② ハンズオン・ビルダー型	顧客の現場に入り込み、PoCから本番環境へのLLM/RAG組み込み・デプロイを高速に実装する（実装8:上流2）	フルスタックエンジニア、Webアプリケーション開発者	Python/TypeScript、API連携、RAG構築、Docker/Cloud
+③ プロダクト・デプロイ型	自社のAI製品やプラットフォームを、大手企業の複雑な個別環境へ最適化して組み込む	プリセールス、カスタマーサクセスエンジニア、パッケージ導入SE	システム統合、API設計、自社製品理解、顧客折衝
+④ ドメインDX・現場密着型	特定業界（製造・建設・金融等）の泥臭い現場プロセスに切り込み、AIエージェント等で業務改革を起こす	業界特化型SIer出身者、事業会社の社内SE/DX推進担当	業界ドメイン知識、現場巻き込み力、業務自動化（RAG/Dify等）
+2. ゲーミフィケーションを取り入れた「FDEタイプ診断」の設計
+
+設問構造（全4〜5問のクイック選択）
+
+これまでの経験：「大規模システムのPM/要件定義」「Web/クラウドアプリのガッツリ開発」「特定の業界業務に特化した開発」「顧客への技術提案・導入支援」
+
+技術的スキル：「上流設計・アーキテクチャ構築が得意」「Python等で自力でコードを書いてデプロイできる」「特定ドメインの業務知識とシステム設計」「API連携や既存システムとの統合」
+
+キャリア志向性・価値観：「顧客の経営や現場の業務を直接変革したい」「最先端のAI技術を自分の手で動かして実装したい」「自社製品のインパクトを大企業へ広げたい」「業界特有の深い課題を技術で解決したい」
+
+ソフトスキル・開発ツール：「曖昧な要件を整理して言語化できる」「Cursor/Claude Codeなどを駆使した高速開発」「現場の職人や担当者と信頼関係を作る泥臭さ」「顧客の役員層へ技術提案を行うプレゼン力」
+
+アウトプット画面の構成イメージ
+
+① あなたの判定タイプ：例「コンサル・アーキテクト型 FDE」
+
+特徴と強み：「SIerで培った要件定義力と顧客折衝力が最大の武器。AIの『ラストワンマイル』を埋める司令塔として最も活躍できるタイプです。」
+
+② FDEレベル判定（5段階）
+
+Lv.1（FDEポテンシャル）: 技術または上流の片方に強みあり。AI基礎知識のアップデートで即挑戦可能。
+
+Lv.2（FDEチャレンジャー）: 現場課題の構造化かAI実装のどちらかが一人立ちレベル。
+
+Lv.3（即戦力FDE）: 顧客折衝とAI組み込みのイメージが両立できている即戦力層（求人獲得圏内）。
+
+Lv.4（リードFDE）: 設計・実装・顧客交渉を1人で完結できる上級プロフェッショナル。
+
+Lv.5（トップFDE）: 年収1,500万〜3,000万超を狙える、外資・急成長スタートアップの核心人材。
+
+※「次のレベルに進むためのアクション（例：Cursorを使ったプロトタイピングのキャッチアップ）」を提示。
+
+③ タイプ別・おすすめFDE求人リスト
+
+診断されたタイプタグ（例：#コンサルアーキテクト型 #年収1,000万〜 #SIer出身歓迎）に完全マッチするFindy掲載求人を3〜5件カード形式で動的表示。
+
+3. 診断ツール構築で参考にすべき「Findyのデータ・要素」
+
+Findyの既存アセットや機能を診断ロジックに組み込むことで、ユーザーの納得感と応募率が高まります。
+
+「価値発揮レポートβ」の設問・分析軸
+Findyが提供する「価値発揮しやすい環境（強みやモチベーションが上がるシチュエーション）」の16の質問軸は、FDE適性の判定にそのまま応用できます。特に「0→1の課題解決が好きか」「既存プロセスの高度化が好きか」という志向性データはタイプ分類に役立ちます。
+
+「スキル偏差値」（GitHub解析データ）
+GitHubの公開コードを独自解析するスキル偏差値（言語別スコア）の要素を取り入れ、「Python/TypeScriptのスキル偏差値が高いユーザー＝ハンズオン・ビルダー型」などのロジックと連携させることが可能です。
+
+「発信力レベル」（Qiita/Zenn/note等の統計）
+FDEは現場で得た知見を自社プロダクトや社外へ還元する動きが重要視されるため、発信力を要素の1つ（バッジやレベル加算項目）として組み込めます。
+
+Findy掲載FDE求人の属性タグデータ
+Findy内のFDE求人特集にある「SIer経験歓迎」「Python/LLM実装必須」「フルリモート」「想定年収（上限1,500万〜2,500万）」などのタグデータを求人カードと連携させることで、診断後のマッチング精度を高められます。
+
+いいですね！診断ツールをつくりたいのですが、コード生成してくれますか？
+
+HTML/Tailwind CSS/JavaScriptで構成した、Web LPやプロトタイプ検証にそのまま埋め込める1ファイル完結の「FDEタイプ診断」コードです。
+
+HTML
 <!DOCTYPE html>
 <html lang="ja">
 <head>
@@ -313,3 +533,486 @@
   </script>
 </body>
 </html>
+ありがとう！まずはイメージをみせるために活用させていただきます。あとで内容は調整させてほしい。
+
+GitHubでとりあえず公開した↓
+
+https://stakapi.github.io/fde_check/
+
+
+
+さっき指示した内容をもとに、このツールのPRDを作成することは可能？
+
+プロトタイプの公開（GitHub Pages）確認しました！動作もサクサクで、このままLPの一部として機能しそうですね。UIも分かりやすいです。
+
+今後の調整や、Findy社内・開発チームと目線合わせをするためのPRD（Product Requirements Document：製品要求仕様書）を作成しました。Markdownファイルとして生成しましたので、GitHubのリポジトリに追加してチーム共有用にご活用ください。
+
+Your Markdown file is ready
+
+MD のアイコン
+FDE_Diagnosis_PRD
+ MD 
+開く
+以下がPRDの主要な構成内容です。今後の内容調整のベースラインにしていただければと思います。
+
+PRDのサマリー（FDEタイプ診断ツール）
+1. 目的と課題解決
+
+課題: シニアSE（SIerのPM等）が「FDEは一部の天才AIエンジニアのもの」と誤解しており、自分たちの武器（上流設計・折衝力）がFDE市場で求められていることに気づいていない。
+
+目的: ゲーミフィケーションを通じて「自身の経験がどう活きるか」を直感的に理解させ、心理的ハードルを下げてFindy上のFDE求人へ送客する。
+
+2. ターゲットユーザー
+
+メイン: 30代〜40代のシニアSE（SIerのPM/PL、ITコンサルタント）
+
+サブ: フルスタックエンジニア、業務系SE、プリセールス
+
+3. コア機能要件
+
+4〜5問のクイック診断: 経験、強み、志向性、AI活用度を問う。
+
+4類型の判定ロジック:
+①コンサル・アーキテクト型（上流・SIer起点）
+②ハンズオン・ビルダー型（実装・ゼロイチ起点）
+③プロダクト・デプロイ型（SaaS・パッケージ導入起点）
+④ドメインDX・現場密着型（特定業界・現場起点）
+
+レベルとアクションの提示: 5段階のレベル判定と、FDEになるためのネクストアクション（例: Cursorを触る、RAGの構造を知る等）を提示。
+
+Findy求人レコメンド: 判定結果にマッチする具体的な求人を3〜5件提示。
+
+4. 今後のFindyデータ連携構想（拡張要件）
+
+価値発揮レポートβ連携: 「0→1志向」「既存プロセス高度化志向」などのデータを判定ロジックの裏付けに使う。
+
+スキル偏差値連携: GitHubから算出したPython/TypeScriptの偏差値を「ビルダー型」の判定加点に使う。
+
+今後の調整の進め方について（ご提案）
+プロトタイプの「内容（質問文や結果テキスト）」をブラッシュアップしていくにあたり、以下のどの部分を優先して調整しましょうか？
+
+質問の切り口（Q1〜Q4）：シニアSEがもっと答えやすい「あるある」な言葉遣いにするか？
+
+結果画面のテキスト：「どう活きるか」の納得感をさらに強めるための文章調整か？
+
+Findy求人のマッピング：実際のFindyの求人タグ（#SIer出身歓迎 など）との繋ぎ込み条件をどう設定するか？
+
+ご要望に合わせて中身をチューニングしていきます！
+
+修正したい点は下記です。
+
+
+
+・課題:
+
+・シニアSE（SIerで経験年数7年以上あるPMなど）が「FDEは一部の天才AIエンジニアのもの」と誤解しており、自分たちの武器（上流設計・折衝力）がFDE市場で求められていることに気づいていない。
+
+・シニアSEで「もしかして自分がやっていることはFDEに近いかも」と思っている人は、「年収を上げられるかも」「AIを使ってよりモダンで新たな環境で活躍できるかも」「今後さらにキャリアアップできるかも」「これまでやってきたことが日の目を見るかも」など新たなキャリアパスの先としてFDEに注目・期待をしているものの、FDEの具体的な役割や実態やスキルレベルが分からない OR あまりにキラキラした面が取り上げられているため、本当に自分の経験が活かせるのかが判断できない。
+
+・シニアSE（SIerで経験年数7年以上あるPMなど）で、キャリアアップの方向性に悩んでいる方、特に技術軸でキャリアを積むほど技術一本で終わらせたくない OR AI時代に技術だけに強みを持ち続けることへの不安を感じている。
+
+・シニアSE（SIerで経験年数7年以上あるPMなど）で、受託開発の場合、顧客の要望に合わせた開発～単なる納品に終わらせず、本質的な課題の発見や定義、技術的な提案から入り本質的な課題解決に貢献したいと考えている
+
+ご提示いただいた修正点は、ターゲット（SIerで7年以上のキャリアを持つシニアSE/PM）の葛藤やリアルなキャリア課題が解像度高く言語化されており、非常に素晴らしいです。
+
+この「受託の限界感」「AI時代へのキャリア不安」「キラキラ感と実務のギャップ」というペルソナ心理を反映し、PRD（製品要求仕様書）の「背景・目的」「ターゲットユーザー」「課題」「要件」を全面的にブラッシュアップしました。
+
+Updated PRD file
+
+MD のアイコン
+FDE_Diagnosis_PRD
+ MD 
+開く
+今回更新したPRDの主なポイント
+1. 課題（Problems to Solve）の精緻化
+ユーザーからいただいた4つの観点を軸に、ペルソナの心理ステップに沿って整理・再構築しました。
+
+認知の誤解: 「FDE＝天才AIエンジニア」という誤解と、上流設計・折衝力の市場価値への無自覚。
+
+解像度不足: 年収UPや新環境への期待はあるものの、キラキラした情報ばかりで自分の経験が活きるか判断不能。
+
+AI時代のキャリア不安: 「技術一本」で積み重ねることへの限界感と、生存戦略の模索。
+
+受託開発の構造的苦悩: 仕様通りの納品で終わらず、本質的な課題定義・提案から伴走したい欲求。
+
+2. 診断ツール側への反映方針（コア要件）
+単に「タイプを分類する」だけでなく、「受託SEで苦労してきた泥臭い経験こそが、FDEでどう報われるか」を言語化して提示するロジックを要件に組み込みました。
+
+アナロジー（置き換え）メッセージ: 「SIerで曖昧な要件を泥臭くまとめた経験＝FDEのコア価値」であることを診断結果で伝える。
+
+ギャップの明示: 「具体的にあと何を学べばイケるのか（例: Cursor等を使ったプロトタイピング）」を提示し、キラキラしたイメージに対する不安を解消する。
+
+このPRDの更新に伴い、先ほどのプロトタイプコード側の設問文や結果文言（診断結果メッセージ）も、このペルソナ（経験7年以上のSIer/PM層）に直接響く表現へ調整することが可能です。次に文言や設問のチューニングを進めたい部分があればお気軽にお知らせください！
+
+ありがとうございます！これを踏まえコードも修正してもらえますか？
+
+PRDの更新内容（シニアSEの泥臭い経験の活かし方、受託への課題感、キャリアへの危機感など）を全面的に反映し、設問文・選択肢・結果のメッセージを改修したHTMLコードを生成しました。
+
+Your HTML file is ready
+
+HTML のアイコン
+fde_diagnosis_v2
+ HTML 
+開く
+主な改修ポイント（コードの変更点）
+タイトル・導入のメッセージを刷新
+
+「FDEは天才AIエンジニアの仕事と諦めていませんか？」「泥臭い上流経験・折衝力がAI時代にどう活きるか」というストレートな問いかけをヘッダーに追加し、心理的ハードルを下げています。
+
+Q1〜Q4の質問軸と選択肢を「シニアSEあるある」へ変更
+
+単なるスキルチェックではなく、「一番泥臭くやり切った経験（Q1）」「受託開発のモヤモヤ（Q2）」「技術一本でいくことへの危機感（Q3）」「リアルな生成AI活用状況（Q4）」という、エモーショナルな文脈で問いかけます。
+
+診断結果に「アナロジー（置き換え）枠」を追加
+
+「あなたのこれまでの経験は、こう活きる」という解説枠（ハイライトされたボックス）を新設しました。
+
+例えばコンサル型なら、「あなたがSIerで培った『曖昧な要件を整理し、泥臭く顧客と合意形成した経験』こそが、FDEで最も価値を発揮します」と、明確に過去の経験の肯定と転換を行います。
+
+ネクストアクションの解像度アップ
+
+「キャリアの閉塞感を打破するアクション」として、「Cursorを使う」「RAGの概念を知る」など、現職のPM業務の延長で明日からできる具体的なステップを提示しました。
+
+UIの微調整
+
+テキスト量が少し増えたため、文字サイズや余白（パディング）、ボタンのホバーエフェクトなどを調整し、よりリッチで読みやすいUIにブラッシュアップしました。
+
+GitHub Pagesのコードをこちらに差し替えていただければ、そのまま検証用ツールとしてよりペルソナに刺さる挙動になります！
+
+
+
+
+Findy Inc. のチャットはモデルのトレーニングには使用されません。Gemini は AI であり、不正確な情報を表示することがあります。プライバシーと Gemini新しいウィンドウで開く
+
+Tracking API & Cloud Trends
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FDEタイプ診断 | Findy シニアSE向けキャリア診断</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .option-card:hover { transform: translateY(-2px); box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06); }
+    .transition-all-custom { transition: all 0.3s ease-in-out; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans min-h-screen flex flex-col items-center py-10 px-4">
+
+  <div class="max-w-3xl w-full bg-white rounded-2xl shadow-xl overflow-hidden border border-slate-200">
+    
+    <!-- Header -->
+    <div class="bg-gradient-to-r from-slate-800 to-indigo-900 text-white p-8 text-center relative">
+      <span class="text-xs uppercase tracking-widest text-indigo-300 font-bold bg-indigo-900/50 px-3 py-1 rounded-full border border-indigo-700/50">Findy シニアSE向けキャリア診断</span>
+      <h1 class="text-2xl md:text-3xl font-bold mt-4 mb-2 leading-tight">FDE（Forward Deployed Engineer）<br class="md:hidden">タイプ診断</h1>
+      <p class="text-sm md:text-base text-indigo-100 mt-3 font-medium leading-relaxed">
+        「FDEは天才AIエンジニアの仕事」と諦めていませんか？<br>
+        受託開発で培ったあなたの**「泥臭い上流経験・折衝力」**が、AI時代にどう活きるか判別します。
+      </p>
+    </div>
+
+    <!-- Quiz Area -->
+    <div id="quiz-container" class="p-6 md:p-10">
+      <!-- Progress Bar -->
+      <div class="mb-8">
+        <div class="flex justify-between text-sm text-slate-500 font-bold mb-2">
+          <span id="progress-text">Q1 / 4</span>
+          <span id="progress-percent">25%</span>
+        </div>
+        <div class="w-full bg-slate-100 rounded-full h-2.5">
+          <div id="progress-bar" class="bg-indigo-600 h-2.5 rounded-full transition-all-custom" style="width: 25%"></div>
+        </div>
+      </div>
+
+      <!-- Question Title -->
+      <h2 id="question-title" class="text-xl md:text-2xl font-bold text-slate-900 mb-6 leading-relaxed">これまでのキャリアで、一番「泥臭く」やり切った経験は？</h2>
+
+      <!-- Options -->
+      <div id="options-container" class="space-y-4">
+        <!-- JSで動的生成 -->
+      </div>
+    </div>
+
+    <!-- Result Area (Initially Hidden) -->
+    <div id="result-container" class="p-6 md:p-10 hidden">
+      
+      <!-- Intro Message -->
+      <div class="text-center mb-8">
+        <div class="inline-block bg-indigo-50 border border-indigo-100 text-indigo-800 text-sm font-bold px-4 py-1.5 rounded-full mb-4">
+          診断完了：あなたの経験が活きるFDEの姿
+        </div>
+        <h2 id="result-type" class="text-2xl md:text-3xl font-extrabold text-slate-900 mb-3 leading-tight">コンサル・アーキテクト型 FDE</h2>
+        <p id="result-badge" class="text-base font-bold text-indigo-600">SIer/PM経験を最大活用する上流イノベーター</p>
+      </div>
+
+      <!-- Experience Analogy Box (The "Aha!" moment) -->
+      <div class="mb-8 bg-amber-50 border-l-4 border-amber-500 p-5 rounded-r-xl">
+        <h3 class="font-bold text-amber-900 text-sm mb-2 flex items-center">
+          <svg class="w-5 h-5 mr-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+          あなたのこれまでの経験は、こう活きる
+        </h3>
+        <p id="result-analogy" class="text-sm text-amber-800 leading-relaxed font-medium">
+          あなたがSIerで培った『曖昧な要件を整理し、泥臭く顧客と合意形成した経験』こそが、FDEで最も価値を発揮します。キラキラした最新AI技術も、現場の業務にフィットさせなければ意味がありません。仕様書通りに作るのではなく、本質的な課題を定義するその「折衝力」が今、AI市場で熱狂的に求められています。
+        </p>
+      </div>
+
+      <!-- FDE Level Card -->
+      <div class="bg-gradient-to-r from-slate-900 to-slate-800 text-white rounded-xl p-6 mb-8 shadow-lg">
+        <div class="flex justify-between items-center mb-3 border-b border-slate-700 pb-3">
+          <span class="text-sm text-slate-300 font-bold">現在の想定FDEレベル</span>
+          <span id="result-level-badge" class="bg-indigo-600 text-white text-sm font-bold px-3 py-1 rounded-full shadow">Lv. 3 / 5</span>
+        </div>
+        <div id="result-level-name" class="text-xl font-bold mb-2">即戦力 FDE ポテンシャル</div>
+        <p id="result-level-desc" class="text-sm text-slate-300 leading-relaxed">
+          十分な上流設計力とプロジェクト推進力をお持ちです。AIの専門家（リサーチャー）になる必要はありません。「どこにAIを使えば業務が回るか」の勘所を掴むだけで、年収1,000万〜1,500万円以上のモダンなAI企業で即戦力として活躍可能です。
+        </p>
+      </div>
+
+      <!-- Action Steps -->
+      <div class="mb-8">
+        <h3 class="font-bold text-slate-900 text-lg mb-4 flex items-center">
+          <svg class="w-5 h-5 text-indigo-600 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+          キャリアの閉塞感を打破するネクストアクション
+        </h3>
+        <div class="bg-slate-50 border border-slate-200 rounded-xl p-5">
+          <ul id="result-actions" class="text-sm text-slate-700 space-y-3 font-medium">
+            <!-- JSで動的生成 -->
+          </ul>
+        </div>
+      </div>
+
+      <!-- Recommended Job List -->
+      <div class="border-t border-slate-200 pt-8">
+        <div class="flex items-center justify-between mb-5">
+          <h3 class="font-bold text-slate-900 text-lg">あなたにおすすめのFDE求人（一例）</h3>
+          <span class="bg-slate-800 text-white text-xs font-bold px-2 py-1 rounded">Findy厳選</span>
+        </div>
+        <div id="job-list" class="space-y-4">
+          <!-- JSで動的生成 -->
+        </div>
+      </div>
+
+      <!-- Footer Buttons -->
+      <div class="mt-10 flex flex-col sm:flex-row gap-4">
+        <button onclick="resetQuiz()" class="w-full sm:w-1/3 py-4 border-2 border-slate-200 rounded-xl text-sm font-bold text-slate-600 hover:bg-slate-50 hover:border-slate-300 transition-all">
+          もう一度診断する
+        </button>
+        <a href="https://findy-code.io/" target="_blank" class="w-full sm:w-2/3 py-4 bg-indigo-600 hover:bg-indigo-700 text-white rounded-xl text-sm font-bold text-center transition-all shadow-lg shadow-indigo-200 flex items-center justify-center group">
+          この条件で求人を見る / キャリア相談する
+          <svg class="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+        </a>
+      </div>
+      
+    </div>
+  </div>
+
+  <script>
+    const questions = [
+      {
+        title: "Q1. これまでのキャリアで、一番「泥臭く」やり切った経験は？",
+        options: [
+          { label: "顧客の曖昧な要望を整理し、なんとか要件定義と合意形成に落とし込んだ経験", type: "consultant" },
+          { label: "炎上プロジェクトや難易度の高い実装を、自らの技術力とコードで突破した経験", type: "builder" },
+          { label: "現場の職人や業務担当者と直接やり取りし、業界特有の複雑な業務をシステム化した経験", type: "domain" },
+          { label: "パッケージやSaaS導入において、既存システムとの複雑な連携やデータ移行を成功させた経験", type: "product" }
+        ]
+      },
+      {
+        title: "Q2. 「受託開発・システム納品」のあり方について、あなたが一番強く感じる課題感は？",
+        options: [
+          { label: "言われた通りに作るだけで、本当に顧客の「本質的な課題」を解決できているのかモヤモヤする", type: "consultant" },
+          { label: "最新技術やモダンなアーキテクチャをもっと取り入れたいのに、レガシーな環境や制約に縛られている", type: "builder" },
+          { label: "納品して終わりではなく、現場の人たちが実際に使いこなして「業務が変わる」まで伴走したい", type: "domain" },
+          { label: "ゼロからスクラッチで作るよりも、優れた既存のツールを素早く組み合わせて価値を出したい", type: "product" }
+        ]
+      },
+      {
+        title: "Q3. AI時代における、あなた自身の「キャリアの危機感や志向性」は？",
+        options: [
+          { label: "「技術一本」で勝負し続けることへの不安。上流設計やビジネス理解を武器に生き残りたい", type: "consultant" },
+          { label: "天才AI人材には敵わないかもしれないが、AIを「使いこなして爆速でモノを作る力」では負けたくない", type: "builder" },
+          { label: "特定業界の深い知識と泥臭い人間関係構築力という、AIに代替されない「人間くさい強み」を活かしたい", type: "domain" },
+          { label: "「作る」価値が下がる中、優れたAI製品を大企業に「安全に導入・定着させるプロ」になりたい", type: "product" }
+        ]
+      },
+      {
+        title: "Q4. 現在の生成AIに対する、あなたのリアルなキャッチアップ状況は？",
+        options: [
+          { label: "要件整理、仕様書のドラフト作成、壁打ち相手としてChatGPTやClaudeを業務で使い倒している", type: "consultant" },
+          { label: "CursorやGitHub Copilotなどを使って、実際にコードを書くスピードを劇的に上げている", type: "builder" },
+          { label: "DifyやLangChain等を使って、自分の手で簡単な社内ツールやプロトタイプを作ってみた", type: "domain" },
+          { label: "主要クラウドのAI関連APIやOpenAI等の技術仕様・セキュリティ要件を常に追っている", type: "product" }
+        ]
+      }
+    ];
+
+    const typeDetails = {
+      consultant: {
+        name: "コンサル・アーキテクト型 FDE",
+        badge: "受託の限界を超える。要件定義力を全振りする「課題定義型」",
+        analogy: "あなたがSIerで培った『曖昧な要件を整理し、泥臭く顧客と合意形成した経験』こそが、FDEで最も価値を発揮します。キラキラしたAI技術も、現場の業務にフィットさせなければ意味がありません。仕様書通りに作るのではなく、本質的な課題を定義するその「折衝力」が今、AI市場で熱狂的に求められています。",
+        level: "Lv. 3 / 5",
+        levelName: "即戦力 FDE ポテンシャル",
+        levelDesc: "十分な上流設計力をお持ちです。「天才AIエンジニア」である必要はありません。「AIで何ができるか」の勘所を掴むだけで、技術一本の不安を払拭し、年収1,000万〜1,500万円以上のモダンなAI企業で活躍可能です。",
+        actions: [
+          "FDEは「手を動かさないコンサル」とは違い、プロトタイプで合意形成します。まずはCursorやClaudeを使い、AI開発のスピード感を体感してください。",
+          "RAG（検索拡張生成）などの「エンタープライズでAIを活用する標準的な仕組み」の理解を深める。"
+        ],
+        jobs: [
+          { company: "日系大手AIソリューション企業", title: "FDE（生成AI/要件定義・アーキテクト）", salary: "1,000万円 〜 1,800万円", tags: ["SIer経験7年以上歓迎", "要件定義力重視", "リモート可"] },
+          { company: "エンタープライズDXスタートアップ", title: "Lead Forward Deployed Engineer", salary: "1,200万円 〜 2,000万円", tags: ["技術×ビジネス", "モダン環境"] }
+        ]
+      },
+      builder: {
+        name: "ハンズオン・ビルダー型 FDE",
+        badge: "最新技術で顧客の目前で価値を生む「実装牽引型」",
+        analogy: "受託開発で『仕様待ち』や『レガシー環境』にフラストレーションを抱えていたあなたに最適です。AI時代のFDEは、分厚い仕様書を書く前に、目の前でプロトタイプを組んで顧客を驚かせます。あなたの「自力で作り切る突破力」がそのままAI時代の武器になります。",
+        level: "Lv. 4 / 5",
+        levelName: "リード FDE スペシャリスト",
+        levelDesc: "高い実装力と新技術へのキャッチアップ力をお持ちです。「受託の納品」ではなく、「自ら課題を見つけて解決する」アプローチに切り替えるだけで、外資系AI企業を含む超高報酬マーケット（1,500万〜3,000万円）のポジションに挑戦できます。",
+        actions: [
+          "与えられた要件を実装する思考から、「顧客の課題に対してどのAI技術を当てるべきか」を提案する思考へシフトする。",
+          "英語での技術ドキュメント読解力を高め、外資系FDEの圧倒的な条件も選択肢に入れる。"
+        ],
+        jobs: [
+          { company: "グローバル先端AIベンダー", title: "Forward Deployed Software Engineer", salary: "2,000万円 〜 4,000万円", tags: ["Python/TS", "実装メイン", "英語環境"] },
+          { company: "次世代AIプラットフォーム企業", title: "FDE (AI Agent & RAG Builder)", salary: "1,200万円 〜 2,200万円", tags: ["モダン技術スタック", "フルリモート"] }
+        ]
+      },
+      domain: {
+        name: "ドメインDX・現場密着型 FDE",
+        badge: "納品で終わらせない。現場の泥臭い業務を変革する「伴走型」",
+        analogy: "現場の職人や業務担当者と直接やり取りしてきた『泥臭い業務理解と人間関係構築力』は、AIには絶対に代替されません。AIが最も入り込みにくい「リアルの現場」の解像度を持つあなたが、最新のAIツール（Dify等）を武器に持つことで、最強の現場DX推進者になれます。",
+        level: "Lv. 3 / 5",
+        levelName: "即戦力 ドメインFDE",
+        levelDesc: "特定業界（製造・建設・金融など）の深い業務知識が最大の価値です。「納品して終わり」の受託開発から抜け出し、事業の根幹を変革する面白さを味わえるフェーズにいます。",
+        actions: [
+          "DifyやLangGraphなどのローコードAIツールを触り、現場の泥臭いワークフローを自動化するイメージを掴む。",
+          "業界特有のデータ（図面、専門用語の手引書など）をAIにどう学習させるか（RAG）の基礎を学ぶ。"
+        ],
+        jobs: [
+          { company: "バーティカルAI SaaS企業", title: "FDE (製造・建設向け現場DX)", salary: "900万円 〜 1,600万円", tags: ["特定ドメイン知識歓迎", "現場密着"] },
+          { company: "モビリティ/社会インフラAI", title: "Forward Deployed Engineer", salary: "1,000万円 〜 1,800万円", tags: ["PoCから本番実装", "出張ベース"] }
+        ]
+      },
+      product: {
+        name: "プロダクト・デプロイ型 FDE",
+        badge: "既存システムとAI製品を融合させる「基盤導入型」",
+        analogy: "「ゼロからスクラッチで作る受託開発」の限界を感じているあなたに最適です。大企業の複雑な既存システムや強固なセキュリティ要件をクリアし、自社のAI製品を安全に統合させる『基盤理解と折衝力』は、SIer出身者ならではの圧倒的な強みです。",
+        level: "Lv. 3 / 5",
+        levelName: "即戦力 プロダクトFDE",
+        levelDesc: "API連携やレガシーシステムとの統合ノウハウが活きるポジションです。「技術一本」のキャリアから、エンタープライズ向けの導入コンサル・アーキテクトへとキャリアを拡張し、年収アップを狙えます。",
+        actions: [
+          "エンタープライズ向けの主要なAI製品（クラウド各社のマネージドAIや、主要AI SaaS）のアーキテクチャを俯瞰する。",
+          "大企業の情シス部門が懸念する「AI導入時のセキュリティ要件やデータガバナンス」の知識をアップデートする。"
+        ],
+        jobs: [
+          { company: "エンタープライズ向けAI SaaS", title: "FDE (Product Integration)", salary: "1,000万円 〜 1,700万円", tags: ["API連携", "SIer導入経験"] },
+          { company: "AIプラットフォーム企業", title: "Forward Deployment Engineer", salary: "1,200万円 〜 2,000万円", tags: ["エンタープライズアーキテクト", "要件定義"] }
+        ]
+      }
+    };
+
+    let currentQuestion = 0;
+    let scores = { consultant: 0, builder: 0, domain: 0, product: 0 };
+
+    function renderQuestion() {
+      const q = questions[currentQuestion];
+      document.getElementById('question-title').innerText = q.title;
+      document.getElementById('progress-text').innerText = `Q${currentQuestion + 1} / ${questions.length}`;
+      const progressPercent = ((currentQuestion + 1) / questions.length) * 100;
+      document.getElementById('progress-bar').style.width = `${progressPercent}%`;
+      document.getElementById('progress-percent').innerText = `${progressPercent}%`;
+
+      const optionsContainer = document.getElementById('options-container');
+      optionsContainer.innerHTML = '';
+
+      q.options.forEach((opt) => {
+        const btn = document.createElement('button');
+        btn.className = "option-card w-full text-left p-5 rounded-xl border border-slate-200 bg-white hover:border-indigo-500 hover:bg-indigo-50 transition-all-custom flex items-center justify-between group";
+        btn.onclick = () => selectOption(opt.type);
+        btn.innerHTML = `
+          <span class="text-sm md:text-base font-bold text-slate-700 group-hover:text-indigo-900 leading-relaxed pr-4">${opt.label}</span>
+          <div class="bg-slate-100 group-hover:bg-indigo-100 rounded-full p-2 flex-shrink-0 transition-colors">
+            <svg class="w-5 h-5 text-slate-400 group-hover:text-indigo-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+          </div>
+        `;
+        optionsContainer.appendChild(btn);
+      });
+    }
+
+    function selectOption(type) {
+      scores[type]++;
+      currentQuestion++;
+
+      if (currentQuestion < questions.length) {
+        renderQuestion();
+      } else {
+        showResult();
+      }
+    }
+
+    function showResult() {
+      document.getElementById('quiz-container').classList.add('hidden');
+      document.getElementById('result-container').classList.remove('hidden');
+
+      let highestType = 'consultant';
+      let maxScore = -1;
+      for (const [type, score] of Object.entries(scores)) {
+        if (score > maxScore) {
+          maxScore = score;
+          highestType = type;
+        }
+      }
+
+      const res = typeDetails[highestType];
+      document.getElementById('result-type').innerText = res.name;
+      document.getElementById('result-badge').innerText = res.badge;
+      document.getElementById('result-analogy').innerText = res.analogy;
+      document.getElementById('result-level-badge').innerText = res.level;
+      document.getElementById('result-level-name').innerText = res.levelName;
+      document.getElementById('result-level-desc').innerText = res.levelDesc;
+
+      const actionsList = document.getElementById('result-actions');
+      actionsList.innerHTML = '';
+      res.actions.forEach(action => {
+        const li = document.createElement('li');
+        li.className = "flex items-start";
+        li.innerHTML = `<svg class="w-5 h-5 text-indigo-500 mr-2 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg><span>${action}</span>`;
+        actionsList.appendChild(li);
+      });
+
+      const jobList = document.getElementById('job-list');
+      jobList.innerHTML = '';
+      res.jobs.forEach(job => {
+        const jobCard = document.createElement('div');
+        jobCard.className = "p-4 rounded-xl border border-slate-200 bg-white hover:border-indigo-300 hover:shadow-md transition-all";
+        
+        let tagsHtml = job.tags.map(t => `<span class="bg-slate-100 text-slate-600 text-xs font-bold px-2 py-1 rounded mr-2 mb-2 inline-block">${t}</span>`).join('');
+        
+        jobCard.innerHTML = `
+          <div class="text-xs font-bold text-indigo-600 mb-1">${job.company}</div>
+          <div class="text-sm md:text-base font-extrabold text-slate-900 mb-2">${job.title}</div>
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between mt-3">
+            <div class="text-sm font-extrabold text-slate-900 mb-2 sm:mb-0">${job.salary}</div>
+            <div class="flex flex-wrap">${tagsHtml}</div>
+          </div>
+        `;
+        jobList.appendChild(jobCard);
+      });
+    }
+
+    function resetQuiz() {
+      currentQuestion = 0;
+      scores = { consultant: 0, builder: 0, domain: 0, product: 0 };
+      document.getElementById('result-container').classList.add('hidden');
+      document.getElementById('quiz-container').classList.remove('hidden');
+      renderQuestion();
+    }
+
+    renderQuestion();
+  </script>
+</body>
+</html>
+fde_diagnosis_v2.html
+「fde_diagnosis_v2.html」を表示しています。
