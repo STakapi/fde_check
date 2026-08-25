@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>FDEタイプ診断 | Findy シニアSE向けキャリア診断</title>
+  <title>FDEタイプ診断 | Findy キャリア診断</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
     .option-card:hover { transform: translateY(-2px); box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06); }
@@ -16,11 +16,13 @@
     
     <!-- Header -->
     <div class="bg-gradient-to-r from-slate-800 to-indigo-900 text-white p-8 text-center relative">
-      <span class="text-xs uppercase tracking-widest text-indigo-300 font-bold bg-indigo-900/50 px-3 py-1 rounded-full border border-indigo-700/50">Findy シニアSE向けキャリア診断</span>
+      <span class="text-xs uppercase tracking-widest text-indigo-300 font-bold bg-indigo-900/50 px-3 py-1 rounded-full border border-indigo-700/50">Findy エンジニア向けキャリア診断</span>
       <h1 class="text-2xl md:text-3xl font-bold mt-4 mb-2 leading-tight">FDE（Forward Deployed Engineer）<br class="md:hidden">タイプ診断</h1>
-      <p class="text-sm md:text-base text-indigo-100 mt-3 font-medium leading-relaxed">
-        「FDEは天才AIエンジニアの仕事」と諦めていませんか？<br>
-        受託開発で培ったあなたの**「泥臭い上流経験・折衝力」**が、AI時代にどう活きるか判別します。
+      <p class="text-base md:text-lg text-indigo-100 mt-3 font-semibold leading-relaxed">
+        あなたの経験、もしかしてFDEとして活かせるかも？
+      </p>
+      <p class="text-xs md:text-sm text-indigo-200 mt-1 font-normal">
+        これまでの経験を活かしてFDEを目指すための、スキル＆志向性チェック（全8問）
       </p>
     </div>
 
@@ -29,16 +31,21 @@
       <!-- Progress Bar -->
       <div class="mb-8">
         <div class="flex justify-between text-sm text-slate-500 font-bold mb-2">
-          <span id="progress-text">Q1 / 4</span>
-          <span id="progress-percent">25%</span>
+          <span id="progress-text">Q1 / 8</span>
+          <span id="progress-percent">13%</span>
         </div>
         <div class="w-full bg-slate-100 rounded-full h-2.5">
-          <div id="progress-bar" class="bg-indigo-600 h-2.5 rounded-full transition-all-custom" style="width: 25%"></div>
+          <div id="progress-bar" class="bg-indigo-600 h-2.5 rounded-full transition-all-custom" style="width: 12.5%"></div>
         </div>
       </div>
 
+      <!-- Category Tag -->
+      <div class="mb-3">
+        <span id="question-category" class="bg-indigo-100 text-indigo-800 text-xs font-bold px-2.5 py-1 rounded">スキルチェック</span>
+      </div>
+
       <!-- Question Title -->
-      <h2 id="question-title" class="text-xl md:text-2xl font-bold text-slate-900 mb-6 leading-relaxed">これまでのキャリアで、一番「泥臭く」やり切った経験は？</h2>
+      <h2 id="question-title" class="text-xl md:text-2xl font-bold text-slate-900 mb-6 leading-relaxed">これまでの実務で、一番実績や手応えがある強みは？</h2>
 
       <!-- Options -->
       <div id="options-container" class="space-y-4">
@@ -52,10 +59,10 @@
       <!-- Intro Message -->
       <div class="text-center mb-8">
         <div class="inline-block bg-indigo-50 border border-indigo-100 text-indigo-800 text-sm font-bold px-4 py-1.5 rounded-full mb-4">
-          診断完了：あなたの経験が活きるFDEの姿
+          診断完了：これまでの経験を活かしてFDEを目指すには？
         </div>
         <h2 id="result-type" class="text-2xl md:text-3xl font-extrabold text-slate-900 mb-3 leading-tight">コンサル・アーキテクト型 FDE</h2>
-        <p id="result-badge" class="text-base font-bold text-indigo-600">SIer/PM経験を最大活用する上流イノベーター</p>
+        <p id="result-badge" class="text-base font-bold text-indigo-600">上流設計・折衝力を最大活用する課題定義のプロフェッショナル</p>
       </div>
 
       <!-- Experience Analogy Box (The "Aha!" moment) -->
@@ -65,7 +72,7 @@
           あなたのこれまでの経験は、こう活きる
         </h3>
         <p id="result-analogy" class="text-sm text-amber-800 leading-relaxed font-medium">
-          あなたがSIerで培った『曖昧な要件を整理し、泥臭く顧客と合意形成した経験』こそが、FDEで最も価値を発揮します。キラキラした最新AI技術も、現場の業務にフィットさせなければ意味がありません。仕様書通りに作るのではなく、本質的な課題を定義するその「折衝力」が今、AI市場で熱狂的に求められています。
+          あなたがこれまで培ってきた『曖昧な要件を整理し、泥臭く顧客と合意形成した経験』こそが、FDEで最も価値を発揮します。最新のAI技術も、顧客のビジネスや現場業務にフィットさせなければ意味がありません。提示された仕様通りに作るだけでなく、本質的な課題を定義するその「折衝力」が今、AI市場で強く求められています。
         </p>
       </div>
 
@@ -77,7 +84,7 @@
         </div>
         <div id="result-level-name" class="text-xl font-bold mb-2">即戦力 FDE ポテンシャル</div>
         <p id="result-level-desc" class="text-sm text-slate-300 leading-relaxed">
-          十分な上流設計力とプロジェクト推進力をお持ちです。AIの専門家（リサーチャー）になる必要はありません。「どこにAIを使えば業務が回るか」の勘所を掴むだけで、年収1,000万〜1,500万円以上のモダンなAI企業で即戦力として活躍可能です。
+          十分な上流設計力とプロジェクト推進力をお持ちです。「天才AIエンジニア」である必要はありません。「どこにAIを使えば業務が回るか」の勘所を掴むだけで、技術×上流の強みを活かし、年収1,000万〜1,500万円以上のモダンなAI環境で即戦力として活躍可能です。
         </p>
       </div>
 
@@ -85,7 +92,7 @@
       <div class="mb-8">
         <h3 class="font-bold text-slate-900 text-lg mb-4 flex items-center">
           <svg class="w-5 h-5 text-indigo-600 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
-          キャリアの閉塞感を打破するネクストアクション
+          これまでの経験を活かしてFDEを目指すアクションステップ
         </h3>
         <div class="bg-slate-50 border border-slate-200 rounded-xl p-5">
           <ul id="result-actions" class="text-sm text-slate-700 space-y-3 font-medium">
@@ -121,40 +128,87 @@
 
   <script>
     const questions = [
+      // --- スキルチェック（Q1〜Q4） ---
       {
-        title: "Q1. これまでのキャリアで、一番「泥臭く」やり切った経験は？",
+        category: "スキルチェック",
+        title: "Q1. これまでの実務で、一番実績や手応えがある役割・強みは？",
         options: [
-          { label: "顧客の曖昧な要望を整理し、なんとか要件定義と合意形成に落とし込んだ経験", type: "consultant" },
-          { label: "炎上プロジェクトや難易度の高い実装を、自らの技術力とコードで突破した経験", type: "builder" },
-          { label: "現場の職人や業務担当者と直接やり取りし、業界特有の複雑な業務をシステム化した経験", type: "domain" },
-          { label: "パッケージやSaaS導入において、既存システムとの複雑な連携やデータ移行を成功させた経験", type: "product" }
+          { label: "顧客の抽象的な要望を整理し、合意形成から要件定義・仕様に落とし込む力", type: "consultant" },
+          { label: "難易度の高い実装やトラブルを、自らの技術力とコード書きで突破する力", type: "builder" },
+          { label: "現場の職人や業務担当者と信頼関係を築き、複雑な業務をシステムに落とし込む力", type: "domain" },
+          { label: "既製ツールやSaaS、APIを組み合わせ、顧客環境へスムーズに統合・適合させる力", type: "product" }
         ]
       },
       {
-        title: "Q2. 「受託開発・システム納品」のあり方について、あなたが一番強く感じる課題感は？",
+        category: "スキルチェック",
+        title: "Q2. システム開発・プロトタイピングに対する自身の実装スタンスは？",
         options: [
-          { label: "言われた通りに作るだけで、本当に顧客の「本質的な課題」を解決できているのかモヤモヤする", type: "consultant" },
-          { label: "最新技術やモダンなアーキテクチャをもっと取り入れたいのに、レガシーな環境や制約に縛られている", type: "builder" },
-          { label: "納品して終わりではなく、現場の人たちが実際に使いこなして「業務が変わる」まで伴走したい", type: "domain" },
-          { label: "ゼロからスクラッチで作るよりも、優れた既存のツールを素早く組み合わせて価値を出したい", type: "product" }
+          { label: "設計やロジック構築が得意で、実装はAIツールやチームと連携して効率化したい", type: "consultant" },
+          { label: "Python/TypeScript等を用い、自分の手で爆速でコードを書いて形にしたい", type: "builder" },
+          { label: "DifyやLangChainなどのツールを活用し、現場課題を解決するプロトタイプを組める", type: "domain" },
+          { label: "クラウド基盤や認証、セキュリティ要件を踏まえた安全なシステム統合が得意", type: "product" }
         ]
       },
       {
-        title: "Q3. AI時代における、あなた自身の「キャリアの危機感や志向性」は？",
+        category: "スキルチェック",
+        title: "Q3. 顧客やステークホルダーとの対話・折衝におけるスタイルは？",
         options: [
-          { label: "「技術一本」で勝負し続けることへの不安。上流設計やビジネス理解を武器に生き残りたい", type: "consultant" },
-          { label: "天才AI人材には敵わないかもしれないが、AIを「使いこなして爆速でモノを作る力」では負けたくない", type: "builder" },
-          { label: "特定業界の深い知識と泥臭い人間関係構築力という、AIに代替されない「人間くさい強み」を活かしたい", type: "domain" },
-          { label: "「作る」価値が下がる中、優れたAI製品を大企業に「安全に導入・定着させるプロ」になりたい", type: "product" }
+          { label: "経営層や事業責任者と対峙し、ビジネスインパクトから逆算して仕様を提案する", type: "consultant" },
+          { label: "開発チームや技術担当者と技術仕様を深く議論し、アーキテクチャを決定する", type: "builder" },
+          { label: "エンドユーザー（現場担当者）の泥臭い悩みを傾聴し、使いやすさを追求する", type: "domain" },
+          { label: "相手の情シス・セキュリティ部門の懸念をクリアし、システム導入を推進する", type: "product" }
         ]
       },
       {
-        title: "Q4. 現在の生成AIに対する、あなたのリアルなキャッチアップ状況は？",
+        category: "スキルチェック",
+        title: "Q4. 現在の生成AIツールや最新技術へのキャッチアップ状況は？",
         options: [
-          { label: "要件整理、仕様書のドラフト作成、壁打ち相手としてChatGPTやClaudeを業務で使い倒している", type: "consultant" },
-          { label: "CursorやGitHub Copilotなどを使って、実際にコードを書くスピードを劇的に上げている", type: "builder" },
-          { label: "DifyやLangChain等を使って、自分の手で簡単な社内ツールやプロトタイプを作ってみた", type: "domain" },
-          { label: "主要クラウドのAI関連APIやOpenAI等の技術仕様・セキュリティ要件を常に追っている", type: "product" }
+          { label: "ChatGPT/Claude等を業務整理、仕様書作成、アイデアの壁打ちに使い倒している", type: "consultant" },
+          { label: "CursorやGitHub Copilotなどを日常的に活用し、コーディング速度を上げている", type: "builder" },
+          { label: "ノーコード/ローコードAIツール（Dify等）を触り、業務自動化の仕組みを試作した", type: "domain" },
+          { label: "主要クラウドのAI API（Azure/AWS/GCP）やOpenAIの技術仕様をチェックしている", type: "product" }
+        ]
+      },
+      
+      // --- 志向性チェック（Q5〜Q8） ---
+      {
+        category: "志向性チェック",
+        title: "Q5. 普段の開発・プロジェクト推進において、強く「モヤモヤ」を感じる瞬間は？",
+        options: [
+          { label: "決められた仕様通りに作るだけで、顧客の本質的な課題解決に踏み込めないとき", type: "consultant" },
+          { label: "最新技術を取り入れたいのに、レガシーな環境や開発プロセスに縛られているとき", type: "builder" },
+          { label: "システムを納品して終わりで、現場の人たちが実際に業務で活かせているか見えないとき", type: "domain" },
+          { label: "毎回ゼロからスクラッチ開発し、既存の優れたアセットを活かしきれていないとき", type: "product" }
+        ]
+      },
+      {
+        category: "志向性チェック",
+        title: "Q6. 今後のエンジニアキャリアで、最も大事にしたい軸・期待するリターンは？",
+        options: [
+          { label: "「技術×上流・ビジネス」の掛け合わせで価値を出し、年収や希少性を大きく引き上げたい", type: "consultant" },
+          { label: "最先端のAI技術を自分の手で動かし、市場から高く評価されるエンジニアでありたい", type: "builder" },
+          { label: "AI時代だからこそ、特定業界の深い知識と「人間にしかできない現場変革」で生き残りたい", type: "domain" },
+          { label: "優れたAIプロダクトをエンタープライズに普及させ、社会的な影響力を持ちたい", type: "product" }
+        ]
+      },
+      {
+        category: "志向性チェック",
+        title: "Q7. FDEとして挑戦してみたい、理想の「プロジェクトでの立ち位置」は？",
+        options: [
+          { label: "顧客の課題定義から入り、AIを活用したシステム構想全体をリードする「司令塔」", type: "consultant" },
+          { label: "顧客の目前でプロトタイプを高速で組み立て、技術で圧倒する「実装牽引者」", type: "builder" },
+          { label: "現場に入り込み、現場担当者と一緒に汗をかいて業務を変えていく「伴走者」", type: "domain" },
+          { label: "自社AIプロダクトを顧客環境へ安全かつスムーズに組み込む「導入アーキテクト」", type: "product" }
+        ]
+      },
+      {
+        category: "志向性チェック",
+        title: "Q8. 今後仕事をする上で、モチベーションが一番高まる顧客との距離感は？",
+        options: [
+          { label: "顧客の経営・事業課題を直接ヒアリングし、自ら提案して採用されたとき", type: "consultant" },
+          { label: "作ったプロトタイプを見せた瞬間、顧客から「これだよ！」と喜ばれたとき", type: "builder" },
+          { label: "現場の作業者から「このツールのおかげで仕事が劇的に楽になった」と言われたとき", type: "domain" },
+          { label: "大企業の複雑なシステム環境に自社プロダクトが無事統合され、動き出したとき", type: "product" }
         ]
       }
     ];
@@ -162,29 +216,29 @@
     const typeDetails = {
       consultant: {
         name: "コンサル・アーキテクト型 FDE",
-        badge: "受託の限界を超える。要件定義力を全振りする「課題定義型」",
-        analogy: "あなたがSIerで培った『曖昧な要件を整理し、泥臭く顧客と合意形成した経験』こそが、FDEで最も価値を発揮します。キラキラしたAI技術も、現場の業務にフィットさせなければ意味がありません。仕様書通りに作るのではなく、本質的な課題を定義するその「折衝力」が今、AI市場で熱狂的に求められています。",
+        badge: "上流設計・折衝力を最大活用する「課題定義プロフェッショナル」",
+        analogy: "あなたがこれまで培ってきた『曖昧な要件を整理し、泥臭く顧客と合意形成した経験』こそが、FDEで最も価値を発揮します。最新のAI技術も、顧客のビジネスや現場業務にフィットさせなければ意味がありません。提示された仕様通りに作るだけでなく、本質的な課題を定義するその「折衝力」が今、AI市場で強く求められています。",
         level: "Lv. 3 / 5",
         levelName: "即戦力 FDE ポテンシャル",
-        levelDesc: "十分な上流設計力をお持ちです。「天才AIエンジニア」である必要はありません。「AIで何ができるか」の勘所を掴むだけで、技術一本の不安を払拭し、年収1,000万〜1,500万円以上のモダンなAI企業で活躍可能です。",
+        levelDesc: "十分な上流設計力と顧客折衝力をお持ちです。「天才AIエンジニア」になる必要はありません。「AIで何ができるか」の構成パターンを掴むだけで、技術×上流の強みを活かし、年収1,000万〜1,500万円以上のモダンなAI環境で活躍可能です。",
         actions: [
-          "FDEは「手を動かさないコンサル」とは違い、プロトタイプで合意形成します。まずはCursorやClaudeを使い、AI開発のスピード感を体感してください。",
-          "RAG（検索拡張生成）などの「エンタープライズでAIを活用する標準的な仕組み」の理解を深める。"
+          "FDEは「指示を待つエンジニア」ではなく、プロトタイプを交えて合意形成します。CursorやClaudeを使い、AI開発のスピード感を体感してみましょう。",
+          "RAG（検索拡張生成）やAIエージェントなど、「エンタープライズでAIを活用する標準的なアーキテクチャ」の理解を深める。"
         ],
         jobs: [
-          { company: "日系大手AIソリューション企業", title: "FDE（生成AI/要件定義・アーキテクト）", salary: "1,000万円 〜 1,800万円", tags: ["SIer経験7年以上歓迎", "要件定義力重視", "リモート可"] },
+          { company: "日系大手AIソリューション企業", title: "FDE（生成AI/要件定義・アーキテクト）", salary: "1,000万円 〜 1,800万円", tags: ["要件定義重視", "顧客折衝", "リモート可"] },
           { company: "エンタープライズDXスタートアップ", title: "Lead Forward Deployed Engineer", salary: "1,200万円 〜 2,000万円", tags: ["技術×ビジネス", "モダン環境"] }
         ]
       },
       builder: {
         name: "ハンズオン・ビルダー型 FDE",
-        badge: "最新技術で顧客の目前で価値を生む「実装牽引型」",
-        analogy: "受託開発で『仕様待ち』や『レガシー環境』にフラストレーションを抱えていたあなたに最適です。AI時代のFDEは、分厚い仕様書を書く前に、目の前でプロトタイプを組んで顧客を驚かせます。あなたの「自力で作り切る突破力」がそのままAI時代の武器になります。",
+        badge: "最新技術で顧客の目前で価値を生む「実装牽引スペシャリスト」",
+        analogy: "『仕様待ちの無駄』や『レガシーな制約』にモヤモヤしてきたあなたに最適です。AI時代のFDEは、分厚い仕様書を書く前に、目の前でプロトタイプを組んで顧客を驚かせます。あなたの「自力で作り切る技術力と突破力」がそのままAI時代の最大の武器になります。",
         level: "Lv. 4 / 5",
         levelName: "リード FDE スペシャリスト",
-        levelDesc: "高い実装力と新技術へのキャッチアップ力をお持ちです。「受託の納品」ではなく、「自ら課題を見つけて解決する」アプローチに切り替えるだけで、外資系AI企業を含む超高報酬マーケット（1,500万〜3,000万円）のポジションに挑戦できます。",
+        levelDesc: "高い実装力と新技術へのキャッチアップ力をお持ちです。「指示通りの実装」から「自ら技術で課題を解く」スタイルへシフトするだけで、外資系AI企業を含む超高報酬マーケット（1,500万〜3,000万円）のポジションへ手が届きます。",
         actions: [
-          "与えられた要件を実装する思考から、「顧客の課題に対してどのAI技術を当てるべきか」を提案する思考へシフトする。",
+          "与えられた仕様を作る思考から、「顧客の課題に対してどのAI技術を当てるべきか」を能動的に提案する思考へシフトする。",
           "英語での技術ドキュメント読解力を高め、外資系FDEの圧倒的な条件も選択肢に入れる。"
         ],
         jobs: [
@@ -194,34 +248,34 @@
       },
       domain: {
         name: "ドメインDX・現場密着型 FDE",
-        badge: "納品で終わらせない。現場の泥臭い業務を変革する「伴走型」",
-        analogy: "現場の職人や業務担当者と直接やり取りしてきた『泥臭い業務理解と人間関係構築力』は、AIには絶対に代替されません。AIが最も入り込みにくい「リアルの現場」の解像度を持つあなたが、最新のAIツール（Dify等）を武器に持つことで、最強の現場DX推進者になれます。",
+        badge: "現場の泥臭い業務課題に切り込み変革を起こす「伴走スペシャリスト」",
+        analogy: "現場のキーマンと直接やり取りしてきた『業務理解と泥臭い人間関係構築力』は、AIには絶対に代替されません。AIが最も入り込みにくい「リアルの現場」の解像度を持つあなたが、最新のAIツールを武器に持つことで、最強の現場DX推進者になれます。",
         level: "Lv. 3 / 5",
         levelName: "即戦力 ドメインFDE",
-        levelDesc: "特定業界（製造・建設・金融など）の深い業務知識が最大の価値です。「納品して終わり」の受託開発から抜け出し、事業の根幹を変革する面白さを味わえるフェーズにいます。",
+        levelDesc: "特定業界や現場オペレーションに関する深い知見が最大の価値です。「作って納品して終わり」から抜け出し、現場の業務プロセスそのものをAIで刷新する面白さを実感できるポジションです。",
         actions: [
-          "DifyやLangGraphなどのローコードAIツールを触り、現場の泥臭いワークフローを自動化するイメージを掴む。",
-          "業界特有のデータ（図面、専門用語の手引書など）をAIにどう学習させるか（RAG）の基礎を学ぶ。"
+          "DifyやLangGraphなどのローコード/マルチエージェントツールを触り、泥臭い業務フローを自動化するイメージを掴む。",
+          "業界特有のデータ（図面、マニュアル、過去ログ等）をAIにどう学習・検索させるか（RAG）の基礎ノウハウを蓄積する。"
         ],
         jobs: [
-          { company: "バーティカルAI SaaS企業", title: "FDE (製造・建設向け現場DX)", salary: "900万円 〜 1,600万円", tags: ["特定ドメイン知識歓迎", "現場密着"] },
+          { company: "バーティカルAI SaaS企業", title: "FDE (製造・建設向け現場DX)", salary: "900万円 〜 1,600万円", tags: ["業界ノウハウ活用", "現場密着"] },
           { company: "モビリティ/社会インフラAI", title: "Forward Deployed Engineer", salary: "1,000万円 〜 1,800万円", tags: ["PoCから本番実装", "出張ベース"] }
         ]
       },
       product: {
         name: "プロダクト・デプロイ型 FDE",
-        badge: "既存システムとAI製品を融合させる「基盤導入型」",
-        analogy: "「ゼロからスクラッチで作る受託開発」の限界を感じているあなたに最適です。大企業の複雑な既存システムや強固なセキュリティ要件をクリアし、自社のAI製品を安全に統合させる『基盤理解と折衝力』は、SIer出身者ならではの圧倒的な強みです。",
+        badge: "大企業の複雑なシステムとAI製品を融合させる「導入アーキテクト」",
+        analogy: "ゼロから毎回スクラッチ開発する効率の悪さに限界を感じているあなたに最適です。大企業の複雑な既存システムや強固なセキュリティ要件をクリアし、優れた自社AI製品を安全に統合させる『基盤理解と調整力』は、これまでの開発経験で培われた確かな強みです。",
         level: "Lv. 3 / 5",
         levelName: "即戦力 プロダクトFDE",
-        levelDesc: "API連携やレガシーシステムとの統合ノウハウが活きるポジションです。「技術一本」のキャリアから、エンタープライズ向けの導入コンサル・アーキテクトへとキャリアを拡張し、年収アップを狙えます。",
+        levelDesc: "API連携やレガシーシステムとの統合ノウハウが活きるポジションです。「単なる開発」から「エンタープライズ向けの導入アーキテクト」へとキャリアを拡張し、年収と市場価値の双方を向上させることができます。",
         actions: [
-          "エンタープライズ向けの主要なAI製品（クラウド各社のマネージドAIや、主要AI SaaS）のアーキテクチャを俯瞰する。",
-          "大企業の情シス部門が懸念する「AI導入時のセキュリティ要件やデータガバナンス」の知識をアップデートする。"
+          "主要なクラウドAI基盤やAI SaaS製品の統合アーキテクチャパターンを俯瞰し、引き出しを増やす。",
+          "エンタープライズ企業の情シス部門が重視する「データガバナンス」「セキュリティ要件」のトレンドを押さえる。"
         ],
         jobs: [
-          { company: "エンタープライズ向けAI SaaS", title: "FDE (Product Integration)", salary: "1,000万円 〜 1,700万円", tags: ["API連携", "SIer導入経験"] },
-          { company: "AIプラットフォーム企業", title: "Forward Deployment Engineer", salary: "1,200万円 〜 2,000万円", tags: ["エンタープライズアーキテクト", "要件定義"] }
+          { company: "エンタープライズ向けAI SaaS", title: "FDE (Product Integration)", salary: "1,000万円 〜 1,700万円", tags: ["API連携", "導入支援経験"] },
+          { company: "AIプラットフォーム企業", title: "Forward Deployment Engineer", salary: "1,200万円 〜 2,000万円", tags: ["エンタープライズ導入", "要件定義"] }
         ]
       }
     };
@@ -231,11 +285,12 @@
 
     function renderQuestion() {
       const q = questions[currentQuestion];
+      document.getElementById('question-category').innerText = q.category;
       document.getElementById('question-title').innerText = q.title;
       document.getElementById('progress-text').innerText = `Q${currentQuestion + 1} / ${questions.length}`;
       const progressPercent = ((currentQuestion + 1) / questions.length) * 100;
       document.getElementById('progress-bar').style.width = `${progressPercent}%`;
-      document.getElementById('progress-percent').innerText = `${progressPercent}%`;
+      document.getElementById('progress-percent').innerText = `${Math.round(progressPercent)}%`;
 
       const optionsContainer = document.getElementById('options-container');
       optionsContainer.innerHTML = '';
